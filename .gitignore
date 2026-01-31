@@ -1,0 +1,17 @@
+# WordPress uploads (heavy folder)
+wp-content/uploads/
+
+# Sensitive config file
+wp-config.php
+
+# Theme build dependencies
+wp-content/themes/jobee/node_modules/
+wp-content/themes/jobee/package-lock.json
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
